@@ -19,11 +19,6 @@
 
 <table>
   <tr>
-    <th colspan="2" align="left">
-      Hey there! I'm Rushikesh 👋
-    </th>
-  </tr>
-  <tr>
     <td width="68%" valign="top">
       <p>
         <b>Backend Developer | Computer Engineering Student</b>
