@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/rvpatil370124-GOAT/rvpatil370124-GOAT/main/assets/blackhole.png" width="100%"/>
+<img src="https://raw.githubusercontent.com/rvpatil370124-GOAT/rvpatil370124-GOAT/main/assets/github-banner.png" width="100%"/>
 
 <br/><br/>
 
