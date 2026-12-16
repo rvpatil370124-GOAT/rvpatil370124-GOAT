@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/rvpatil370124-GOAT/rvpatil370124-GOAT/main/assets/github-banner.png" width="100%"/>
@@ -14,15 +15,38 @@
 
 <br/>
 
-<h2 align="center">🚀 ABOUT ME</h2>
+<!-- ABOUT ME -->
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/rvpatil370124-GOAT/rvpatil370124-GOAT/main/assets/terminal.svg" alt="About me terminal" width="100%"/>
-
-</div>
+<table>
+  <tr>
+    <th colspan="2" align="left">
+      Hey there! I'm Rushikesh 👋
+    </th>
+  </tr>
+  <tr>
+    <td width="68%" valign="top">
+      <p>
+        <b>Backend Developer | Computer Engineering Student</b>
+      </p>
+      <p>
+        I'm a third-year Computer Engineering student based in Nashik, India, passionate about backend engineering, clean architecture and scalable systems.
+      </p>
+      <p>
+        Currently, I'm building a college project management platform and strengthening my knowledge of JavaScript, Node.js and Linux internals.
+      </p>
+      <p>
+        I'm also interested in system design, distributed systems and AI engineering.
+      </p>
+    </td>
+    <td width="32%" align="center" valign="middle">
+      <img src="./assets/about-orb.gif" width="210" alt="Animated neon orb"/>
+    </td>
+  </tr>
+</table>
 
 <br/>
+
+<!-- CONNECT -->
 
 <h2 align="center">🤝 CONNECT</h2>
 
@@ -48,6 +72,8 @@
 
 <br/>
 
+<!-- TECH STACK -->
+
 <h2 align="center">💻 TECH STACK</h2>
 
 <div align="center">
@@ -58,11 +84,14 @@
 
 <br/>
 
+<!-- GITHUB STATS -->
+
 <h2 align="center">📊 GITHUB STATS</h2>
 
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=rvpatil370124-GOAT&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&count_private=true&include_all_commits=true&cache_seconds=0" />
+
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rvpatil370124-GOAT&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&count_private=true&cache_seconds=0" />
 
 <br/>
@@ -72,6 +101,8 @@
 </div>
 
 <br/>
+
+<!-- ACTIVITY GRAPH -->
 
 <h2 align="center">📈 ACTIVITY GRAPH</h2>
 
@@ -83,11 +114,12 @@
 
 <br/>
 
+<!-- COMMIT ACTIVITY -->
+
 <h2 align="center">⌘ COMMIT ACTIVITY</h2>
 
 <div align="center">
 
-<!-- pacman -->
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rvpatil370124-GOAT/rvpatil370124-GOAT/output/pacman-contribution-graph-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rvpatil370124-GOAT/rvpatil370124-GOAT/output/pacman-contribution-graph.svg">
@@ -97,6 +129,8 @@
 </div>
 
 <br/>
+
+<!-- PHILOSOPHY -->
 
 <h2 align="center">⌘ PHILOSOPHY</h2>
 
